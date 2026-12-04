@@ -266,3 +266,54 @@ out*.txt
 
 
 
+
+# === CONAN: Local environments ===
+/LAW/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# === Credentials and local configuration ===
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+*.pem
+*.key
+
+# === Local databases and generated indices ===
+*.sqlite3
+*.faiss
+*.pkl
+
+# === Model weights and archives ===
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.tar.gz
+*.wandb
+
+# === Local research artifacts ===
+/files/
+/gitHubRepo/
+/Grad/
+/Data_Set/
+/DataSet/
+*.log
+*.bak
+*.crdownload
+
+# === Notebook artifacts ===
+.ipynb_checkpoints/
+
+# CONAN legacy generated data
+/test/legal-assistant/data/
+
+# CONAN runtime-generated artifacts
+/Testing/legal-ai-assistant/data/sessions/
+/Testing/legal-ai-assistant/data/inbox/
+/Testing/legal-ai-assistant/data/answer_cache.json
+/Testing/legal-ai-assistant/data/.ingested_files.json
